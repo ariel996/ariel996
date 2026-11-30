@@ -19,7 +19,7 @@ Voir les dépôts épinglés ci-dessus.
 ## 📫 Contact
 
 - Courriel : arieldeguilique@hotmail.com
-- LinkedIn : [à ajouter]
+- LinkedIn : Ariel Nana
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ariel996&theme=dark)
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ariel996&count_private=true&show_icons=true&include_all_commits=true&hide_rank=true&theme=dark&bg_color=00000000)
