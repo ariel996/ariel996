@@ -1,32 +1,25 @@
-### Hi, I'm Ariel Nana <img src="https://raw.githubusercontent.com/Bruno-rose/Bruno-rose/main/wave.gif" width="30">
+### Bonjour, je suis Ariel Nana 👋
 
-I'm a computer scientist and developer who is passionate about multiculturalism, running, and playing the music.
+Développeur full-stack .NET et ingénieur IA, basé à Montréal.
 
-I'm excited about the new possibilities that technology is providing us to solve significant problems, especially in the realms of medical applications, artificial intelligence, finance and education.
+Je conçois des API et des applications web sécurisées en C# / ASP.NET Core, avec des interfaces Angular et des services Python. Je travaille aussi sur des assistants IA (LangChain, Ollama, API OpenAI) et sur l'automatisation DevOps (Docker, Kubernetes, Azure DevOps).
 
+## ⚡ Compétences
 
+**Backend :** C#, ASP.NET Core, Python (FastAPI, Flask), Clean Architecture, API REST
+**Frontend :** Angular, React, TypeScript
+**IA :** LangChain, OpenAI API, Ollama, Azure AI
+**DevOps :** Docker, Kubernetes, Azure DevOps, GitHub Actions
+**Données et tests :** SQL Server, PostgreSQL, Redis, xUnit, Cypress, Pytest
 
+## 📌 Projets
 
-## ⚡ Technologies
+Voir les dépôts épinglés ci-dessus.
 
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![Pytorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Numpy](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Latex](https://img.shields.io/badge/LaTeX-47A141?style=for-the-badge&logo=LaTeX&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Vim](https://img.shields.io/badge/VIM-%2311AB00.svg?&style=for-the-badge&logo=vim&logoColor=white)
-![VScode](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Microsoft Azure](https://img.shields.io/badge/microsoft%20azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Amazon AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+## 📫 Contact
 
-
+- Courriel : arieldeguilique@hotmail.com
+- LinkedIn : [à ajouter]
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ariel996&theme=dark)
-![Github Stats](https://github-readme-stats.vercel.app/api?username=ariel996&count_private=true&show_icons=true&include_all_commits=true&hide_rank=true&theme=dark&bg_color=00000000)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ariel996&count_private=true&show_icons=true&include_all_commits=true&hide_rank=true&theme=dark&bg_color=00000000)
